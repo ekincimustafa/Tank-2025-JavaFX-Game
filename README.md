@@ -1,5 +1,41 @@
-Tank 2025 - JavaFX Arcade GameA retro-style, real-time tank battle game developed using JavaFX. This project was created as part of the BBM104 Introduction to Programming Laboratory II course at Hacettepe University.🎮 Game OverviewIn Tank 2025, you control a yellow tank to defend yourself against waves of enemy tanks. The game features a dynamic camera system, smooth animations, and strategic gameplay with indestructible walls.Key Technical Features:Real-time Rendering: Built on JavaFX AnimationTimer for consistent frame updates.Dynamic Camera: Implements a scrolling camera that follows the player across a large $1440 \times 900$ map.AABB Collision Detection: Custom implementation of Axis-Aligned Bounding Box for precise tank-wall and bullet-tank interactions.Memory Efficiency: Uses static image loading in the Wall class to optimize memory usage across hundreds of map objects.Object-Oriented Design: Clear separation of concerns between game logic (GameManager), player controls, and enemy AI.🛠 PrerequisitesJava SDK 8 (Oracle Version recommended).+1No external libraries (JSON, etc.) or FXML/CSS were used; the GUI is built entirely with Java code.🚀 How to RunTo ensure assets (images) load correctly, the application must be compiled and run from the root directory.Clone the repository:Bashgit clone https://github.com/KULLANICI_ADIN/Tank-2025-JavaFX.git
-cd Tank-2025-JavaFX
-Compile the source code:Bashjavac src/*.java
-Run the game:Bashjava -cp src Main
-🕹 ControlsArrow Keys: Move the Tank.X: Fire Bullet.P: Pause / Resume.R: Restart Game (During Pause or Game Over).ESC: Exit Game.📜 Project DetailsAuthor: Mustafa Ekinci.Course: BBM104 - Spring 2025.Demo Video: Watch on YouTube.
+# Tank 2025 - JavaFX Game
+
+This project is a JavaFX-based tank combat game developed as part of the **BBM 104 - Introduction to Programming Laboratory II** course at Hacettepe University. The game challenges the player to survive against enemy tanks while accumulating points through strategic combat.
+
+## 🎮 Gameplay and Controls
+
+The player controls a yellow tank and must navigate the map to destroy enemy units while avoiding incoming fire.
+
+* **Movement:** Use **Arrow Keys** (Up, Down, Left, Right) to navigate.
+* **Fire:** Press the **X** key to shoot bullets.
+* **Pause:** Press the **P** key to toggle the pause menu.
+* **Restart:** Press the **R** key to restart after a Game Over or while paused.
+* **Exit:** Press the **ESC** key to close the game immediately.
+
+## ✨ Key Features
+
+* **Dynamic Camera (Scrolling):** Implements both horizontal and vertical scrolling, allowing the player to explore a map larger than the window size (Bonus Feature).
+* **Artificial Intelligence:** Enemy tanks move in cardinal directions and fire at random intervals to create a dynamic challenge.
+* **Collision System:** Robust AABB collision detection prevents tanks from passing through walls and manages bullet-to-object interactions.
+* **Visual Effects:** Includes smooth tread movement animations and explosion effects for both wall impacts and tank destruction.
+* **Score & Lives:** Players start with 3 lives. Each enemy destroyed increases the score displayed in the HUD.
+
+## 🛠️ Technical Specifications
+
+* **Language:** Java 8 (Oracle).
+* **Framework:** JavaFX (Strictly no FXML or external CSS used, as per requirements).
+* **Architecture:** Utilizes a centralized `GameManager` with an `AnimationTimer` loop for real-time rendering and logic updates.
+* **Graphics:** High-performance manual rendering using the JavaFX `Canvas` API.
+
+## 🚀 How to Run
+
+1.  Ensure you have **Java 8 SDK** installed on your system.
+2.  Navigate to the project directory.
+3.  Compile the source files:
+    ```bash
+    javac Main.java
+    ```
+4.  Run the application:
+    ```bash
+    java Main
+    ```

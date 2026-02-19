@@ -1,2 +1,4 @@
-src/*.class
 .idea/
+*.class
+*out/
+*.iml
